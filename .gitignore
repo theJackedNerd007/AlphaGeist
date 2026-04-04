@@ -1,0 +1,414 @@
+# =============================================================================
+# GEOPOLITICAL TRADING INTELLIGENCE APP — .gitignore
+# Covers: React Frontend + Node.js Backend + Python FastAPI AI Service
+# =============================================================================
+
+
+# =============================================================================
+# 🔐 SECRETS & ENVIRONMENT VARIABLES — NEVER COMMIT THESE
+# =============================================================================
+.env
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
+.env.staging
+*.env
+
+# Keep example files (they have no real secrets)
+!.env.example
+!.env.sample
+!.env.template
+
+
+# =============================================================================
+# 🐍 PYTHON (AI Service — FastAPI)
+# =============================================================================
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+virtualenv/
+.virtualenvs/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+pytest.ini
+pytestmark
+
+# MyPy / type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath
+*.sage.py
+
+# Spyder
+.spyderproject.db
+.spyproject
+
+# Rope
+.ropeproject
+
+# PyCharm
+.idea/
+
+# pyenv
+.python-version
+
+
+# =============================================================================
+# 🟢 NODE.JS (Backend — Express)
+# =============================================================================
+
+# Dependencies
+node_modules/
+jspm_packages/
+bower_components/
+
+# Build output
+dist/
+build/
+out/
+.next/
+.nuxt/
+.cache/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+lib-cov/
+coverage/
+*.lcov
+.nyc_output/
+
+# Grunt
+.grunt/
+
+# Lock files (optional — keep if you want reproducible installs)
+# package-lock.json
+# yarn.lock
+
+# Optional npm cache
+.npm/
+.eslintcache
+.stylelintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn integrity file
+.yarn-integrity
+
+# parcel cache
+.parcel-cache/
+
+# Serverless
+.serverless/
+
+# FuseBox
+.fusebox/
+
+# DynamoDB Local
+.dynamodb/
+
+# TernJS
+.tern-port
+
+# Stores VSCode versions
+.vscode-test/
+
+# Snowpack
+snowpack/
+
+
+# =============================================================================
+# ⚛️ REACT (Frontend — Create React App)
+# =============================================================================
+
+# Build output
+frontend/build/
+frontend/.cache/
+
+# Testing
+frontend/coverage/
+
+# Misc CRA files
+frontend/.pnp
+frontend/.pnp.js
+
+
+# =============================================================================
+# 🗄️ DATABASE
+# =============================================================================
+
+# MongoDB local data
+data/
+mongodb-data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Database dumps
+*.sql
+*.dump
+*.bson
+
+# MongoDB connection strings in any stray config files
+mongod.conf
+
+
+# =============================================================================
+# 🔑 API KEYS & CREDENTIALS — CATCH-ALL PATTERNS
+# =============================================================================
+
+# Generic secret files
+secrets/
+credentials/
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.csr
+*.der
+*.jks
+*.keystore
+*.truststore
+*.gpg
+*.asc
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+*.ppk
+
+# API key files
+api_keys.txt
+api_keys.json
+apikeys.*
+secrets.json
+secrets.yaml
+secrets.yml
+config/secrets.*
+
+# Auth tokens
+token.json
+token.txt
+auth.json
+*.token
+
+
+# =============================================================================
+# 💻 OPERATING SYSTEM FILES
+# =============================================================================
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+Icon?
+*.dmg
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+
+# =============================================================================
+# 🛠️ EDITORS & IDEs
+# =============================================================================
+
+# VSCode
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json.example
+*.code-workspace
+
+# JetBrains (PyCharm, WebStorm, IntelliJ)
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.idea_modules/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim / Neovim
+*.swp
+*.swo
+*~
+.netrwhist
+Session.vim
+.vim/
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+auto-save-list
+tramp
+.\#*
+
+
+# =============================================================================
+# 📦 MISC / BUILD TOOLS
+# =============================================================================
+
+# Docker
+*.dockerignore
+docker-compose.override.yml
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+crash.log
+
+# Ansible
+*.retry
+
+# Compiled binary addons (Node native modules)
+build/Release/
+
+# Optional eslint cache
+.eslintcache
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Webpack
+.webpack/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+*.orig
+*.rej
+
+
+# =============================================================================
+# 📋 PROJECT-SPECIFIC
+# =============================================================================
+
+# Local test scripts with hardcoded data
+test_local.*
+scratch.*
+playground.*
+debug.*
+
+# Any files named with "secret", "private", or "key" anywhere
+*secret*
+*private*
+*credential*
+# (but NOT: .env.example, README.md, etc.)
+
+# Local override configs
+config.local.js
+config.local.json
+config.local.py
+
+# Anthropic / OpenAI key files (extra safety)
+anthropic_key*
+openai_key*
+claude_key*
